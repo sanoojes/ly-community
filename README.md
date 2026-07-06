@@ -1,6 +1,6 @@
 # ly-community
 
-This repository contains Lua animation scripts made & contributed by users, for users.
+This repository contains Lua & `dur` animation scripts made & contributed by users, for users.
 
 ## Contributing
 
