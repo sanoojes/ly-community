@@ -6,9 +6,9 @@ All Lua animations go here, alongside a quick description of each and what they 
 
 1-dimensional elementary cellular automata in a reverse-waterfall animation. Switches between rules with RGB coloring and responsive center framing.
 
-## `BlackHole.lua`
+## `Gargantua.lua`
 
-Procedural Gargantua-style black hole with event horizon shadow, photon ring, swirling Doppler-shifted accretion disk, gravitational lensing halo, and twinkling starfield.
+Procedural black hole with event horizon shadow, photon ring, swirling Doppler-shifted accretion disk, gravitational lensing halo, and twinkling starfield.
 
 ## `Starfield.lua`
 
