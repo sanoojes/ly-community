@@ -1,6 +1,8 @@
 # ly-community
 
 > Modified fork of [fairyglade/ly-community](https://codeberg.org/fairyglade/ly-community) (maintained at [sanoojes/ly-community](https://github.com/sanoojes/ly-community)).
+>
+> **AI Disclaimer:** The modifications, 16:10 padding script, and newly added Lua animations (`BlackHole.lua`, `Starfield.lua`, `MatrixRain.lua`, `Aurora.lua`) in this fork were generated with AI assistance.
 
 This repository contains Lua & `dur` animation scripts for the [Ly display manager](https://codeberg.org/fairyglade/ly).
 
